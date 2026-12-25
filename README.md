@@ -29,3 +29,5 @@ Nuadha setup will guide you through setup and you shouldn't need to manually dow
 Use only connections you have permission to monitor. This build processes traffic locally and disables raw packet recording and the developer inspector. Character names, inventory, and other game history can persist in local databases. Treat non-general databases and backups as private. Keep the Web UI and companion API on a trusted network and restrict access to your own devices.
 
 The release includes no game dump, personal databases, credentials, or recordings.
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/root50199)
