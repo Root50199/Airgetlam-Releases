@@ -2,7 +2,9 @@
 
 Airgetlam is the local parser that supplies live game information to Nuadha companions. This repository contains compiled x64 releases and checksums.
 
-**Downloads** · [Windows x64](https://github.com/Root50199/Airgetlam-Releases/releases/tag/v0.1.2) · [Linux x64 and WSL 2](https://github.com/Root50199/Airgetlam-Releases/releases/tag/v0.1.2)
+**Downloads** [Linux x64 and WSL 2](https://github.com/Root50199/Airgetlam-Releases/releases/tag/v0.1.2)
+
+Windows v0.1.2 was withdrawn after a Microsoft Defender detection. Do not run that Windows build.
 
 ## Set up with Nuadha
 
