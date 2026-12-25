@@ -2,11 +2,13 @@
 
 Airgetlam is the local parser that supplies live game information to Nuadha companions. This repository contains compiled x64 releases and checksums.
 
-**Downloads** [Windows x64, Linux x64 and WSL 2](https://github.com/Root50199/Airgetlam-Releases/releases/tag/v0.1.4)
+**Downloads** [Windows x64, Linux x64 and WSL 2](https://github.com/Root50199/Airgetlam-Releases/releases/tag/v0.1.5)
 
 Windows v0.1.2 was withdrawn after a Microsoft Defender detection. Do not run that Windows build.
 
 ## Launch on Windows
+
+**Windows capture requires [Npcap](https://npcap.com/#download).** Install it inside the Windows VM running Airgetlam. If the viewer reports a loading error, install or repair Npcap, close Airgetlam with Ctrl+C and reopen it. Linux and WSL 2 builds do not need Npcap.
 
 In a Windows VM, double-click `airgetlam.exe` to start the server and open [the local viewer](http://127.0.0.1:8317). Airgetlam runs as a console application. Keep the console open and press Ctrl+C to stop. Closing the browser leaves the server running. Double-click again to reopen the viewer.
 
